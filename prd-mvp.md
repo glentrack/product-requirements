@@ -19,6 +19,8 @@ Highland games piping and drumming competitions run entirely on paper. Judges wr
 | Organizer | Persistent account | Creates and manages games and events; views results; announces winners |
 | Steward | Event-scoped access code | Enters judge placings for their assigned events on the day |
 
+> Do we need some middleground account that an Organizer can create that allows for longer term access and some elevated privileges?
+
 Judges, participants, and governing body administrators are explicitly out of scope for MVP.
 
 ---
@@ -100,6 +102,8 @@ The steward enters the event on the day using their access code. They see only t
 - Lowest composite score wins
 - Tie-breaker: ensemble judge placing
 
+> What about competitions like Chicago where there are 8 judges? The application schema supports 1 or more judges
+
 ### Solo Competitions
 
 - Minimum 1 judge
@@ -111,6 +115,8 @@ The steward enters the event on the day using their access code. They see only t
 
 Selecting a competition type (e.g. "Grade 4 Solo Snare", "Grade 1 Band Medley") automatically applies the correct scoring logic. The organizer does not configure scoring rules manually.
 
+> Perhaps we could make this a bit more generic? Whenever a competition is created we should have a "tie breaker" judge (e.g. Ensemble). I'm not sure what the rules are for Chicago but I'd have to assume it'll need to come down to a single tie breaking judge. I like the idea of having "ready to go" templates that take the thinking out of it.
+
 ---
 
 ## Competition Types Supported in MVP
@@ -121,15 +127,18 @@ Selecting a competition type (e.g. "Grade 4 Solo Snare", "Grade 1 Band Medley") 
 
 ### Solo piping
 - Grades 5–1, Open
+> Grade 4 Sr., Grade 4 Jr., and Practice Chanter?
 
 ### Solo snare drumming
 - Grades 5–1, Open
 
 ### Solo tenor drumming
 - Grades 4–1, Open
+> I don't know if the associations have numbers for tenor drumming grades? Some do and some don't? We'd have to handle this I think.
 
 ### Solo bass drumming
 - Grades 4–1, Open
+> Same comment for tenor grades
 
 ### Drum Major
 - Amateur, Open
@@ -152,6 +161,10 @@ Selecting a competition type (e.g. "Grade 4 Solo Snare", "Grade 1 Band Medley") 
 | Protest management | Handled verbally on the day |
 | Payment processing | Not relevant to MVP |
 | Multi-organizer / governing body admin view | Future GTM feature |
+
+> At the very least, I think organizers should be able to make the results public so that anyone can view them?
+> We already have the print mode working
+> I think we need some type of CSV import so that way organizers can upload which contestants have paid?
 
 ---
 
