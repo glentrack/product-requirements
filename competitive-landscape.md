@@ -28,6 +28,8 @@ There is no meaningful digital competition in this space. The current workflow i
 ### General sports scoring apps
 Apps like **ScoreVision**, **Heja**, or generic tournament bracket tools exist but are not built for the piping and drumming placement model. They don't understand weighted multi-judge scoring, the 1st–6th solo placement rule, or discipline-specific judging panels. Adapting them would require significant workaround.
 
+> MWPBA heavily uses CompetitionSuite. Seems like that would be one of our biggest competitors.
+
 ### Spreadsheets (Excel / Google Sheets)
 Some more organised events have moved tabulation from paper to a laptop spreadsheet. This partially solves the arithmetic error problem but:
 - Still requires manual data entry from paper sheets
